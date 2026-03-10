@@ -1,0 +1,482 @@
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================
+# VIRTUAL ENVIRONMENT
+# ==============================
+.venv/
+venv/
+ENV/
+env/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==============================
+# IDE & EDITORS
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==============================
+# PROJECT SPECIFIC
+# ==============================
+
+# Modelos de ML (pueden ser muy grandes)
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+models/
+weights/
+checkpoints/
+
+# Videos y datos de entrada
+data/input/*.mp4
+data/input/*.avi
+data/input/*.mov
+data/input/*.mkv
+data/input/*.MOV
+data/input/*.MP4
+data/input/*.webm
+data/input/*.flv
+
+# Resultados de procesamiento
+data/output/*.mp4
+data/output/*.csv
+data/output/*.json
+data/output/*.txt
+data/output/*.log
+data/output/videos_divididos/
+data/output/processed_videos/
+data/output/analysis_results/
+
+# Videos divididos
+videos_divididos/
+segmento_*.mp4
+
+# Logs del sistema
+*.log
+logs/
+logs.txt
+
+# Archivos temporales
+temp/
+tmp/
+*.tmp
+*.temp
+
+# ==============================
+# JUPYTER NOTEBOOKS
+# ==============================
+.ipynb_checkpoints
+*.ipynb
+
+# ==============================
+# TESTING
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ==============================
+# DOCUMENTATION
+# ==============================
+docs/_build/
+.readthedocs.yml
+
+# ==============================
+# CONFIGURATION FILES
+# ==============================
+config_local.py
+settings_local.py
+.env.local
+.env.production
+
+# ==============================
+# DATABASE
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# SYSTEM FILES
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==============================
+# YOLO SPECIFIC
+# ==============================
+runs/
+yolov8*.pt
+yolov5*.pt
+*.weights
+
+# ==============================
+# OPENCV & COMPUTER VISION
+# ==============================
+*.xml
+*.yml
+*.yaml
+haarcascades/
+lbpcascades/
+
+# ==============================
+# EASYOCR
+# ==============================
+.easyocr/
+
+# ==============================
+# PYTORCH
+# ==============================
+*.pkl
+*.pickle
+
+# ==============================
+# VEHICLE ANALYSIS PROJECT SPECIFIC
+# ==============================
+
+# Archivos de configuración personalizados
+config_personal.py
+my_config.py
+dev_config.py
+debug_config.py
+
+# Videos de prueba grandes
+test_videos/
+sample_videos/
+videos/
+input/
+
+# Resultados de experimentos
+experiments/
+results/
+analysis_results/
+processed_videos/
+
+# Archivos de backup
+*.bak
+*.backup
+*_backup.*
+
+# Archivos de caché específicos del proyecto
+.cache/
+cache/
+
+# Archivos temporales de procesamiento
+temp_*.mp4
+temp_*.csv
+processing_temp/
+
+# Archivos de diagnóstico y debug
+debug_*.png
+debug_*.jpg
+diagnostic_*.txt
+test_output/
+
+# Archivos de estadísticas y reportes
+reports/
+statistics/
+*.report
+
+# Archivos de configuración de modelos
+model_config.json
+weights_config.yaml
+training_config.py
+
+# ==============================
+# ADDITIONAL PROJECT FILES
+# ==============================
+
+# Archivos de instalación y setup
+install_log.txt
+setup_log.txt
+dependency_log.txt
+install_*.log
+setup_*.log
+
+# Archivos de prueba específicos
+test_*.mp4
+sample_*.mp4
+demo_*.mp4
+test_*.jpg
+test_*.png
+sample_*.jpg
+sample_*.png
+
+# Archivos de configuración de IDE específicos
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/compiler.xml
+.idea/encodings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Archivos de sistema específicos de Windows
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Archivos de sistema específicos de macOS
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Archivos de sistema específicos de Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================
+# PROJECT OUTPUTS & RESULTS
+# ==============================
+
+# Videos procesados
+*_processed.mp4
+*_processed.avi
+*_processed.mov
+processed_*.mp4
+processed_*.avi
+processed_*.mov
+
+# Archivos CSV de resultados
+results_*.csv
+analysis_*.csv
+vehicle_data_*.csv
+traffic_*.csv
+
+# Archivos de log específicos del proyecto
+processing.log
+detection.log
+tracking.log
+ocr.log
+alpr.log
+
+# Archivos de configuración de procesamiento
+processing_config.json
+detection_config.yaml
+tracking_config.yaml
+
+# ==============================
+# MACHINE LEARNING MODELS
+# ==============================
+
+# Modelos YOLO
+yolov8*.pt
+yolov5*.pt
+yolov3*.weights
+yolov4*.weights
+custom_*.pt
+trained_*.pt
+
+# Modelos de OCR
+ocr_*.pt
+plate_*.pt
+text_*.pt
+
+# Modelos de tracking
+tracker_*.pt
+deep_sort_*.pt
+
+# ==============================
+# DATASETS & TRAINING DATA
+# ==============================
+
+# Datasets de entrenamiento
+datasets/
+training_data/
+validation_data/
+test_data/
+
+# Archivos de anotaciones
+annotations/
+labels/
+*.txt
+*.xml
+*.json
+
+# ==============================
+# PERFORMANCE & MONITORING
+# ==============================
+
+# Archivos de rendimiento
+performance_*.log
+benchmark_*.txt
+timing_*.csv
+
+# Archivos de monitoreo
+monitoring/
+metrics/
+profiling/
+
+# ==============================
+# BACKUP & ARCHIVE
+# ==============================
+
+# Archivos de respaldo
+backup/
+backups/
+archive/
+archives/
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tar.bz2
+
+# ==============================
+# DEVELOPMENT & TESTING
+# ==============================
+
+# Archivos de desarrollo
+dev_*.py
+test_*.py
+debug_*.py
+experiment_*.py
+
+# Archivos de prueba
+pytest_cache/
+.coverage
+htmlcov/
+.pytest_cache/
+.coverage.*
+
+# ==============================
+# DOCUMENTATION & REPORTS
+# ==============================
+
+# Documentación generada
+docs/_build/
+docs/build/
+_site/
+
+# Reportes generados
+reports/
+documentation/
+*.pdf
+*.docx
+*.pptx
+
+# ==============================
+# ENVIRONMENT & CONFIGURATION
+# ==============================
+
+# Variables de entorno
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Configuración local
+local_config.py
+local_settings.py
+dev_settings.py
+prod_settings.py
+
+# ==============================
+# CACHE & TEMPORARY FILES
+# ==============================
+
+# Archivos de caché
+.cache/
+cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos temporales
+temp/
+tmp/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# ==============================
+# SECURITY & KEYS
+# ==============================
+
+# Archivos de claves y certificados
+*.key
+*.pem
+*.crt
+*.csr
+secrets/
+keys/
+certificates/
+
+# ==============================
+# MEDIA & ASSETS
+# ==============================
+
+# Imágenes de prueba
+test_images/
+sample_images/
+demo_images/
+
+# Videos de prueba
+test_videos/
+sample_videos/
+demo_videos/
+
+# Archivos de audio
+*.wav
+*.mp3
+*.aac
+*.flac

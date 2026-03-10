@@ -1,0 +1,2 @@
+Requirement already satisfied: tqdm in c:\users\unsaa\pycharmprojects\vehicle_placas_vision_project\.venv\lib\site-packages (4.66.1)
+Requirement already satisfied: colorama in c:\users\unsaa\pycharmprojects\vehicle_placas_vision_project\.venv\lib\site-packages (from tqdm) (0.4.6)
